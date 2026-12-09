@@ -19,5 +19,10 @@
     "dataset",
     "training"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "Tuneweights",
+  "documentationUrl": "https://tuneweights.com/docs",
+  "supportUrl": "https://tuneweights.com/contact",
+  "privacyPolicyUrl": "https://tuneweights.com/privacy",
+  "termsOfServiceUrl": "https://tuneweights.com/terms"
 }

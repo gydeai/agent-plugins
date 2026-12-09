@@ -17,5 +17,10 @@
     "fine-tuning",
     "deploy"
   ],
-  "icon": ".claude-plugin/icon.png"
+  "icon": ".claude-plugin/icon.png",
+  "displayName": "Portweights",
+  "documentationUrl": "https://portweights.com/docs",
+  "supportUrl": "https://portweights.com/contact",
+  "privacyPolicyUrl": "https://portweights.com/privacy",
+  "termsOfServiceUrl": "https://portweights.com/terms"
 }
