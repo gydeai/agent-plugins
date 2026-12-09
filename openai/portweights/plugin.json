@@ -1,0 +1,50 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "portweights",
+  "version": "0.3.0",
+  "description": "Serve a Qwen3-8B LoRA adapter as a private, OpenAI-compatible API, billed per token. Deploy from a folder or Hugging Face, get a base URL, model ID and key.",
+  "author": {
+    "name": "Gyde",
+    "url": "https://gyde.ai"
+  },
+  "license": "MIT",
+  "keywords": [
+    "lora",
+    "inference",
+    "openai-compatible",
+    "qwen3",
+    "fine-tuning",
+    "deploy"
+  ],
+  "homepage": "https://portweights.com/?ref=chatgpt-directory",
+  "repository": "https://github.com/gydeai/agent-plugins",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Portweights",
+        "shortDescription": "Serve LoRA adapters as an API",
+        "longDescription": "Serve a Qwen3-8B LoRA adapter (rank 64 or lower) as a private, OpenAI-compatible API, billed per token: $0.10 per million input tokens and $0.40 per million output, with $5 free credit. The agent deploys an adapter from a local folder or a Hugging Face repo, waits until it is serving, and gives you a base URL, a model ID and an API key shown once, which it keeps out of your code. It can also list deployments, check status, rotate keys and show your balance. Only Qwen3-8B adapters are supported. Needs uv and a Portweights account (browser sign-in). Prompts and replies are not stored.",
+        "developerName": "Gyde",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Deploy a LoRA adapter from a folder or Hugging Face",
+          "Create and rotate API keys",
+          "List deployments and check status",
+          "Show credit and usage"
+        ],
+        "websiteURL": "https://portweights.com/?ref=chatgpt-directory",
+        "supportURL": "https://portweights.com/contact",
+        "privacyPolicyURL": "https://portweights.com/privacy",
+        "termsOfServiceURL": "https://portweights.com/terms",
+        "defaultPrompt": [
+          "Deploy the adapter in ./my-adapter on Portweights.",
+          "Deploy the Hugging Face adapter owner/name as an API.",
+          "What is my Portweights balance?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

@@ -18,12 +18,22 @@ Each plugin adds a skill (when and how to use the tool) and an MCP server (the t
 /plugin install portweights@gyde
 ```
 
-## Codex, Cursor and other MCP clients
+## Codex
 
 ```bash
-codex mcp add tuneweights -- uvx --from 'tuneweights[portweights]' tuneweights mcp
-codex mcp add portweights -- uvx portweights mcp
+codex plugin marketplace add gydeai/agent-plugins
+codex plugin add tuneweights@gyde
+codex plugin add portweights@gyde
 ```
+
+## Gemini CLI
+
+```bash
+gemini extensions install https://github.com/gydeai/tuneweights-gemini-extension
+gemini extensions install https://github.com/gydeai/portweights-gemini-extension
+```
+
+## Cursor and other MCP clients
 
 For other clients, add a stdio server with command `uvx` and arguments `portweights mcp` (or
 `--from tuneweights[portweights] tuneweights mcp`). Both are also in the

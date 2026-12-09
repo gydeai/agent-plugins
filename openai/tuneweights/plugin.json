@@ -1,0 +1,52 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tuneweights",
+  "version": "0.7.0",
+  "description": "Fine-tune Qwen3, Llama or Gemma on your data with LoRA: check the dataset, train, compare with the base model, download the PEFT adapter or deploy it.",
+  "author": {
+    "name": "Gyde",
+    "url": "https://gyde.ai"
+  },
+  "license": "MIT",
+  "keywords": [
+    "fine-tuning",
+    "lora",
+    "qlora",
+    "qwen3",
+    "llama",
+    "gemma",
+    "dataset",
+    "training"
+  ],
+  "homepage": "https://tuneweights.com/?ref=chatgpt-directory",
+  "repository": "https://github.com/gydeai/agent-plugins",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Tuneweights",
+        "shortDescription": "Fine-tune models on your data",
+        "longDescription": "Fine-tune an open-weight model (Qwen3-8B, Qwen3-1.7B, Llama 3.1 8B, Llama 3.2 3B or Gemma 3 1B) on your own data with LoRA. The agent checks your JSONL or CSV dataset on your machine, starts a training job on managed GPUs once you agree to a spending limit (the first job is free), follows it, and shows how the fine-tuned model compares with the base model on held-out examples. You get a standard PEFT adapter to download, or a Qwen3-8B adapter can be served as a private API on Portweights. Needs uv and a Tuneweights account (browser sign-in). Datasets are uploaded to tuneweights.com and kept until you delete them.",
+        "developerName": "Gyde",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Check a fine-tuning dataset locally",
+          "Start and follow LoRA training jobs",
+          "Compare the fine-tuned model with the base model",
+          "Download or deploy the adapter"
+        ],
+        "websiteURL": "https://tuneweights.com/?ref=chatgpt-directory",
+        "supportURL": "https://tuneweights.com/contact",
+        "privacyPolicyURL": "https://tuneweights.com/privacy",
+        "termsOfServiceURL": "https://tuneweights.com/terms",
+        "defaultPrompt": [
+          "Check data.jsonl and tell me if it is ready to fine-tune on.",
+          "Fine-tune Qwen3-8B on data.jsonl with a $5 limit.",
+          "How did my last training job compare with the base model?"
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}
