@@ -1,0 +1,21 @@
+{
+  "name": "portweights",
+  "version": "0.3.0",
+  "description": "Serve a Qwen3-8B LoRA adapter as a private, OpenAI-compatible API, billed per token. Deploy from a folder or Hugging Face, get a base URL, model ID and key.",
+  "author": {
+    "name": "Gyde",
+    "url": "https://gyde.ai"
+  },
+  "homepage": "https://portweights.com/?ref=claude-directory",
+  "repository": "https://github.com/gydeai/agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "lora",
+    "inference",
+    "openai-compatible",
+    "qwen3",
+    "fine-tuning",
+    "deploy"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}
