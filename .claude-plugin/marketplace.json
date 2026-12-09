@@ -1,0 +1,17 @@
+{
+  "name": "gyde",
+  "owner": { "name": "Gyde", "url": "https://gyde.ai" },
+  "metadata": { "description": "Fine-tune open models on your data and serve them as private APIs, from your coding agent." },
+  "plugins": [
+    {
+      "name": "tuneweights",
+      "source": "./plugins/tuneweights",
+      "description": "Check a fine-tuning dataset, fine-tune Qwen3, Llama or Gemma with LoRA, compare with the base model, download or deploy the adapter."
+    },
+    {
+      "name": "portweights",
+      "source": "./plugins/portweights",
+      "description": "Serve a Qwen3-8B LoRA adapter as a private, OpenAI-compatible API, billed per token."
+    }
+  ]
+}

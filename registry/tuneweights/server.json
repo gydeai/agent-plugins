@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gydeai/tuneweights",
+  "title": "Tuneweights",
+  "description": "Fine-tune Qwen3, Llama or Gemma on your data with LoRA and compare it with the base model.",
+  "websiteUrl": "https://tuneweights.com/?ref=mcp",
+  "repository": { "url": "https://github.com/gydeai/agent-plugins", "source": "github" },
+  "version": "0.7.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "tuneweights",
+      "version": "0.7.0",
+      "runtimeHint": "uvx",
+      "transport": { "type": "stdio" },
+      "packageArguments": [{ "type": "positional", "value": "mcp" }]
+    }
+  ]
+}

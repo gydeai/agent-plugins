@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "tuneweights": { "command": "uvx", "args": ["--from", "tuneweights[portweights]>=0.7.0", "tuneweights", "mcp"] }
+  }
+}

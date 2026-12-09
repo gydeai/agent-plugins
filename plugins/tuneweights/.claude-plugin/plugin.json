@@ -1,0 +1,10 @@
+{
+  "name": "tuneweights",
+  "version": "0.7.0",
+  "description": "Fine-tune Qwen3, Llama or Gemma on your data with LoRA: check the dataset, train, compare with the base model, download the PEFT adapter or deploy it.",
+  "author": { "name": "Gyde", "url": "https://gyde.ai" },
+  "homepage": "https://tuneweights.com/?ref=plugin",
+  "repository": "https://github.com/gydeai/agent-plugins",
+  "license": "MIT",
+  "keywords": ["fine-tuning", "lora", "qlora", "qwen3", "llama", "gemma", "dataset", "training"]
+}
