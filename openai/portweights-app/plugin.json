@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "portweights",
-  "version": "1.0.1",
-  "description": "Serve a Qwen3-8B LoRA adapter from Hugging Face as a private API.",
+  "version": "1.0.2",
+  "description": "Deploy a fine-tuned model from Hugging Face as a private API, or try one of ours.",
   "author": {
     "name": "Gyde",
     "url": "https://gyde.ai"
@@ -12,35 +12,36 @@
   "license": "MIT",
   "keywords": [
     "lora",
-    "inference",
-    "qwen3",
     "fine-tuning",
-    "deploy",
-    "hugging-face",
-    "chat-completions"
+    "fine-tuned model",
+    "hugging face",
+    "deploy model",
+    "api",
+    "inference",
+    "qwen3"
   ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Portweights",
-        "shortDescription": "Serve LoRA adapters as an API",
-        "longDescription": "Portweights turns a fine-tuned LoRA adapter into a private API with the standard chat completions format, so existing SDKs and tools work with it. Ask to deploy an adapter from a Hugging Face repo and you get a base URL and a model ID within about a minute. API keys never appear in the chat: you get a link to your Portweights page, where you reveal the key once. You can also list your deployments, check one's status and see your credit and usage. For developers who have trained a LoRA adapter for Qwen3-8B (rank 64 or lower) and want to use it in an app. Other base models are not supported yet. Deleting deployments and rotating keys are done on the Portweights website. Prompts and replies sent to your model are not stored.",
+        "shortDescription": "Deploy fine-tuned models as an API",
+        "longDescription": "Portweights turns a fine-tuned model into a private API with the standard chat completions format, so existing SDKs and tools work with it. Ask to deploy a LoRA adapter from a Hugging Face repo and you get a base URL and a model ID within about a minute. No adapter yet? Ask for one of our ready-made models: workplace injury coding, consumer complaint classification or vehicle defect triage. New accounts get $5 of credit to try them. API keys never appear in the chat: you get a link to your Portweights page, where you reveal the key once. You can also list your deployments, check one's status and see your credit and usage. Adapters must be for Qwen3-8B (rank 64 or lower). Other base models are not supported yet. Deleting deployments and rotating keys are done on the Portweights website. Prompts and replies sent to your model are not stored.",
         "developerName": "Gyde",
         "category": "Developer Tools",
         "capabilities": [
           "Deploy a LoRA adapter from Hugging Face",
+          "Try our ready-made fine-tuned models",
           "List deployments and check status",
-          "Link to reveal an API key",
-          "Show credit and usage"
+          "Link to reveal an API key"
         ],
         "websiteURL": "https://portweights.com/?ref=chatgpt-directory",
         "supportURL": "https://portweights.com/contact",
         "privacyPolicyURL": "https://portweights.com/privacy",
         "termsOfServiceURL": "https://portweights.com/terms",
         "defaultPrompt": [
-          "Deploy the Hugging Face adapter Gydeai/complaint-classifier-us-cfpb.",
-          "List my Portweights deployments.",
-          "What is my Portweights balance?"
+          "Show me ready-made models I can deploy on Portweights.",
+          "Deploy the Hugging Face adapter Gydeai/oiics-3.0-qwen3-8b-lora.",
+          "List my Portweights deployments."
         ],
         "brandColor": "#0A0A0A",
         "brandColorDark": "#FFFFFF",
@@ -103,7 +104,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "First release: deploy LoRA adapters from Hugging Face, list deployments, check status and credit, and get a link to reveal API keys."
+        "release_notes": "When you have no adapter, Portweights now offers our ready-made models (injury coding, complaint classification, vehicle defect triage), and shows the prompt each was trained on after you deploy it."
       }
     }
   }
