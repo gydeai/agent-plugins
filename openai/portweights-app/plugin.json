@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "portweights",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Deploy a fine-tuned model from Hugging Face as a private API, or try one of ours.",
   "author": {
     "name": "Gyde",
@@ -24,8 +24,8 @@
     "com.openai": {
       "interface": {
         "displayName": "Portweights",
-        "shortDescription": "Deploy fine-tuned models as an API",
-        "longDescription": "Portweights turns a fine-tuned model into a private API with the standard chat completions format, so existing SDKs and tools work with it. Ask to deploy a LoRA adapter from a Hugging Face repo and you get a base URL and a model ID within about a minute. No adapter yet? Ask for one of our ready-made models: workplace injury coding, consumer complaint classification or vehicle defect triage. New accounts get $5 of credit to try them. API keys never appear in the chat: you get a link to your Portweights page, where you reveal the key once. You can also list your deployments, check one's status and see your credit and usage. Adapters must be for Qwen3-8B (rank 64 or lower). Other base models are not supported yet. Deleting deployments and rotating keys are done on the Portweights website. Prompts and replies sent to your model are not stored.",
+        "shortDescription": "Fine-tuned models as an API",
+        "longDescription": "Portweights turns a fine-tuned model into a private API with the standard chat completions format, so existing SDKs and tools work with it. Ask to deploy a LoRA adapter from a Hugging Face repo and you get a base URL and a model ID within about a minute. No adapter yet? Ask for one of our ready-made models: workplace injury coding, consumer complaint classification or vehicle defect triage. API keys never appear in the chat: you get a link to your Portweights page, where you reveal the key once. You can also list your deployments, check one's status and see your credit and usage. Adapters must be for Qwen3-8B (rank 64 or lower). Other base models are not supported yet. Deleting deployments and rotating keys are done on the Portweights website. Prompts and replies sent to your model are not stored.",
         "developerName": "Gyde",
         "category": "Developer Tools",
         "capabilities": [
