@@ -27,7 +27,7 @@
     "com.openai": {
       "interface": {
         "displayName": "Portweights",
-        "shortDescription": "Fine-tuned models as an API",
+        "shortDescription": "LoRA APIs + jailbreak checks",
         "longDescription": "Portweights turns a fine-tuned model into a private API with the standard chat completions format, so existing SDKs and tools work with it. Ask to deploy a LoRA adapter from a Hugging Face repo and you get a base URL and a model ID within about a minute. Want to know if a message is a jailbreak or prompt injection attempt? Ask Portweights to check it with Gyde Guard, our fine-tuned detector, and get a key to run the same check from your own app. No adapter yet? Ask for one of our ready-made models: workplace injury coding, consumer complaint classification or vehicle defect triage. API keys never appear in the chat: you get a link to your Portweights page, where you reveal the key once. You can also list your deployments, check one's status and see your credit and usage. Adapters must be for Qwen3-8B (rank 64 or lower). Other base models are not supported yet. Deleting deployments and rotating keys are done on the Portweights website. Prompts and replies sent to your model are not stored.",
         "developerName": "Gyde",
         "category": "Developer Tools",
